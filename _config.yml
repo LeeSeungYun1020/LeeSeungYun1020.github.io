@@ -16,9 +16,10 @@ github_username:  LeeSeungYun1020
 
 
 # Build settings
-theme: minima
 plugins:
   - jekyll-feed
+sass:
+  sourcemap: never
 exclude:
   - .sass-cache/
   - .jekyll-cache/
