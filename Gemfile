@@ -7,6 +7,12 @@ source 'https://rubygems.org'
 # Use `github-pages` instead of `jekyll`
 # gem "jekyll", "~> 4.3.2"
 gem 'github-pages', '~> 228', group: :jekyll_plugins
+
+# Jekyll and its dependencies require these gems on Ruby 3.4.
+gem 'base64'
+gem 'bigdecimal'
+gem 'csv'
+
 # Theme
 gem 'minima', '~> 2.5'
 
